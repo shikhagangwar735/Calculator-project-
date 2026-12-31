@@ -9,7 +9,7 @@ body {
   margin-top: 50px;
   background: linear-gradient(to right, #ff9a9e, #a18cd1);
 }
-h2 { color: white; }
+h2 { color: purple; }
 input {
   width: 230px;
   height: 55px;
@@ -17,7 +17,7 @@ input {
   text-align: right;
   border: none;
   border-radius: 10px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
   padding-right: 10px;
 }
 button {
@@ -31,6 +31,7 @@ button {
   cursor: pointer;
 }
 button:hover { background: #ffe082; }
+ .clear {background: white; color: black;}
 </style>
 </head>
 <body>
@@ -53,7 +54,7 @@ button:hover { background: #ffe082; }
 <button onclick="add('-')">-</button>
 <br>
 <button onclick="add('0')">0</button>
-<button onclick="clearDisplay()">C</button>
+<button class = "clear" onclick="clearDisplay()">C</button>
 <button onclick="calculate()">=</button>
 <button onclick="add('+')">+</button>
 
