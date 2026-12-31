@@ -1,17 +1,40 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Calculator</title>
+<title>Shikha Calculator</title>
 <style>
-body { text-align: center; font-family: Arial; background: #f2f2f2; }
-.calculator { background: white; width: 260px; margin: 50px auto; padding: 20px; border-radius: 10px; }
-#display { width: 90%; height: 50px; font-size: 24px; text-align: right; margin-bottom: 10px; }
-button { width: 55px; height: 55px; font-size: 20px; margin: 3px; cursor: pointer; }
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 50px;
+  background: linear-gradient(to right, #ff9a9e, #a18cd1);
+}
+h2 { color: white; }
+input {
+  width: 230px;
+  height: 55px;
+  font-size: 26px;
+  text-align: right;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  padding-right: 10px;
+}
+button {
+  width: 55px;
+  height: 55px;
+  font-size: 20px;
+  margin: 4px;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+button:hover { background: #ffe082; }
 </style>
 </head>
 <body>
-<div class="calculator">
-<h2>Calculator</h2>
+<h2>Shikha Calculator</h2>
 <input type="text" id="display" readonly>
 <br>
 <button onclick="add('7')">7</button>
@@ -33,7 +56,7 @@ button { width: 55px; height: 55px; font-size: 20px; margin: 3px; cursor: pointe
 <button onclick="clearDisplay()">C</button>
 <button onclick="calculate()">=</button>
 <button onclick="add('+')">+</button>
-</div>
+
 <script>
 function add(value) {
   document.getElementById("display").value += value;
@@ -42,8 +65,7 @@ function clearDisplay() {
   document.getElementById("display").value = "";
 }
 function calculate() {
-  let result = eval(document.getElementById("display").value);
-  document.getElementById("display").value = result;
+  document.getElementById("display").value = eval(document.getElementById("display").value);
 }
 </script>
 </body>
